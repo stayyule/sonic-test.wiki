@@ -1,9 +1,9 @@
 # 远端调试开发工具
 
 - [工具介绍](#工具介绍)
-- 安装
-- 运行及调试
-- 常见问题
+- [安装](#安装)
+- [运行及调试](#运行及调试)
+- [常见问题](#常见问题)
 
 
 ## 工具介绍
@@ -29,13 +29,15 @@ nohup /usr/bin/code-server --bind-addr 0.0.0.0:8080 >> code-server-log.log 2>&1 
 > 提示：可通过当前目录下code-server-log.log文件查看实时log。
 
 - 通过游览器输入Testbed的管理地址+端口（8080）访问Code-Server。密码查看、修改在~/.config/code-server/config.yaml
+  
+![image](https://github.com/stayyule/sonic-test/wiki/image/DEBUG_1.png)
+
 - 登录Code-Server，在欢迎界面选择Open folder
   (选择Sonic-mgmt文件夹)。或者从Ixia指定仓库克隆，
   选择克隆仓----输入 Ixia仓库地址选择仓库后自动跳转到选择
   本地路径code-server会自动克隆仓库，克隆后会自动提示是否打开
   本地目录
   
-![image](https://github.com/stayyule/sonic-test/wiki/image/DEBUG_1.png)
 - 自动跳转到Explorer视图，该视图可对远端文件进行增、删改、查等文件级别的操作（如果没有跳转子手工选择）
 - 安装插件。选择扩展视图，安装Python插件（必选）
 - 启用插件

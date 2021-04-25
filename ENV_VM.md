@@ -27,7 +27,7 @@ keysight官网
 
 ```xml
 <domain type="kvm">     
-    <name>VE1</name>   //虚拟机名称 
+    <name>ixiave1</name>   //虚拟机名称 
     <memory unit="MiB">8192</memory>   //虚拟机最大内存上线     
     <currentMemory unit="MiB">8192</currentMemory>    //虚拟机当前 内存 
     <vcpu>4</vcpu>     //cpu数量 

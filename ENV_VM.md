@@ -23,7 +23,7 @@ keysight官网
 
 - 开启VM: 
 
-编辑配置文件 VE1.xml 
+编辑配置文件 ixiave1.xml 
 
 ```xml
 <domain type="kvm">     
@@ -91,8 +91,8 @@ keysight官网
 运行以下命令行：
 
 ```
-virsh define VE1.xml 
-virsh start VE1 
+virsh define ixiave1.xml 
+virsh start ixiave1 
 ```
 
 ### IxNetwork API Server部署说明

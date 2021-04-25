@@ -106,7 +106,7 @@ virsh start VE1
 建议到keysight官网 
 下载9.10或以上版本的
 [IxNetwork Web Edition - Docker deployment](https://support.ixiacom.com/public/support-overview/product-support/downloads-updates/versions/68)
-，请确保该版本与硬件测试仪版本一致
+，请确保该版本与IxNetwork VE版本一致
 
 - docker
 

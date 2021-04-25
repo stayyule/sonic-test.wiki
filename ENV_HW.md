@@ -1,14 +1,14 @@
 # 硬件仪表测试床
 
 - [测试拓扑图](#测试拓扑图)
-- [IxNetwork API Server 部署](#IxNetwork API Server部署说明)
+- [IxNetwork API Server 部署]
 
 ## 测试拓扑图
 
 硬件测试仪与被测设备端口一一相连
 
 ![image](./image/ENV_HW_1.png)
- 
+
 ## IxNetwork API Server部署说明
 
 - 部署方式

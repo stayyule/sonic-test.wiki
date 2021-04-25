@@ -20,3 +20,8 @@
 - [运行及调试](https://github.com/stayyule/sonic-test/wiki/DEBUG#运行及调试)
 - [常见问题](https://github.com/stayyule/sonic-test/wiki/DEBUG#常见问题)
 
+# 硬件、虚拟化仪表测试床区别
+
+- [拓扑](https://github.com/stayyule/sonic-test/wiki/COMPARE#拓扑)
+- [适用场景](https://github.com/stayyule/sonic-test/wiki/COMPARE#适用场景)
+- [配置区别](https://github.com/stayyule/sonic-test/wiki/COMPARE#配置区别)

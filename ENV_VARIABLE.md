@@ -1,8 +1,8 @@
 # 环境参数修改
 - [运行测试环境](#运行测试环境)
 - [修改inventory文件](#修改inventory文件)
-- [修改testbed.csv文件](#修改testbed.csv文件)
-- [修改sonic_ixia_links.csv](#修改ansible/files/sonic_ixia_links.csv)
+- [修改testbed.csv文件](#修改testbedcsv文件)
+- [修改sonic_ixia_links.csv](#修改ansiblefilessonic_ixia_linkscsv)
 
 ## 运行测试环境
 

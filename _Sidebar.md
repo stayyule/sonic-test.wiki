@@ -3,7 +3,7 @@
 - [硬件仪表测试床](https://github.com/stayyule/sonic-test/wiki/ENV_HW)
 - [虚拟化仪表测试床](https://github.com/stayyule/sonic-test/wiki/ENV_VM)
 - [License安装](https://github.com/stayyule/sonic-test/wiki/ENV_LICENSE)
-- 环境参数修改(https://github.com/stayyule/sonic-test/wiki/ENV_VARIABLE)
+- [环境参数修改](https://github.com/stayyule/sonic-test/wiki/ENV_VARIABLE)
 
 
 # 远端调试开发工具

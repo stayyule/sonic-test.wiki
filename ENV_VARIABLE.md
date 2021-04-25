@@ -1,3 +1,9 @@
+#环境参数修改
+- [运行测试环境](#运行测试环境)
+- [修改inventory文件](#修改inventory文件)
+- [修改testbed.csv文件](#修改testbed.csv文件)
+- [修改sonic_ixia_links.csv](#修改ansible/files/sonic_ixia_links.csv)
+
 ## 运行测试环境
 
 ```
@@ -5,7 +11,9 @@ docker load -i docker load -i sonic_mgmt_general_version.tar
 docker run -ti -d -p 10022:22  --restart=always --name sonicfor-1 --privileged=true sonic_mgmt_general_version:v0910
 ```
 
-## 修改inventory文件, 进入/var/johnar/sonic-mgmt/ansible，修改以下文件：
+## 修改inventory文件
+
+进入/var/johnar/sonic-mgmt/ansible，修改以下文件：
 
 - 打开example_ixia文件，修改DUT相关信息
 
@@ -13,7 +21,8 @@ docker run -ti -d -p 10022:22  --restart=always --name sonicfor-1 --privileged=t
 
 ## 修改testbed.csv文件
 
-该文件用于添加新的测试拓扑，和社区测试环境的拓扑添加略有不同，
+该文件用于添加新的测试拓扑，和社区测试环境的拓扑添加略有不同
+
 - vm_base列为使用的测试仪表的名称，该名称对应的IP地址定义在/ansible /ixia文件中
 - ptf_ip列为ixnetwork api server的IP地址
 - ptf_image_name列未使用

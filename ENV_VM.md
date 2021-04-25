@@ -1,7 +1,9 @@
 
 ## 虚拟化仪表测试床
 
-包括虚拟化仪表IxNetwork VE和IxNetwork API Server的部署
+- 测试拓扑图
+- IxNetwork VE 部署
+- IxNetwork API Server 部署
 
 ### 测试拓扑图：
 

@@ -1,6 +1,7 @@
 ## 硬件仪表测试床
 
-包括硬件测试仪和IxNetwork API Server的部署
+- 测试拓扑图
+- IxNetwork API Server 部署
 
 ### 测试拓扑图
 

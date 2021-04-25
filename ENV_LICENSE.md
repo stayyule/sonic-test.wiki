@@ -1,0 +1,1 @@
+登录IxNetwork Web UI进入 Administration-> LICENSE MANAGER->ACTIVATE LICENSE激活license，该功能在9.10及以上版本支持，若使用9.10之前版本，请额外安装License Utility进行License激活。

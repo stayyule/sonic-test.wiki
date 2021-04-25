@@ -15,7 +15,7 @@ Code-Server 是为开发者构建一个便捷统一的开发环境，让开发�
 ## 安装
 
 - 切换到当前用户的根目录： cd ~
-- 下载Code-Server
+- 下载Code-Server并安装
 ```
 curl -fOL https://github.com/cdr/code-server/releases/download/v3.9.2/code-server3.9.2amd64.deb
 sudo dpkg -i code-server3.9.2amd64.deb
@@ -31,13 +31,12 @@ nohup /usr/bin/code-server --bind-addr 0.0.0.0:8080 >> code-server-log.log 2>&1 
 - 通过游览器输入Testbed的管理地址+端口（8080）访问Code-Server。密码查看、修改在~/.config/code-server/config.yaml
   
 ![image](https://github.com/stayyule/sonic-test/wiki/image/DEBUG_1.png)
-  密码查看、修改
 
 ![image](https://github.com/stayyule/sonic-test/wiki/image/DEBUG_2.png)
 
 - 登录Code-Server，在欢迎界面选择Open folder
   (选择sonic-test文件夹)。或者从Ixia指定仓库克隆，
-  选择克隆仓----输入 Ixia仓库(https://github.com/stayyule/sonic-test.git)地址
+  选择克隆仓----输入 Ixia仓库(https://github.com/stayyule/sonic-test.git) 地址
 
 ![image](https://github.com/stayyule/sonic-test/wiki/image/DEBUG_3.png)
   选择仓库后自动跳转到选择本地路径
@@ -47,7 +46,7 @@ nohup /usr/bin/code-server --bind-addr 0.0.0.0:8080 >> code-server-log.log 2>&1 
 
 ![image](https://github.com/stayyule/sonic-test/wiki/image/DEBUG_5.png)
   
-- 自动跳转到Explorer视图，该视图可对远端文件进行增、删改、查等文件级别的操作（如果没有跳转子手工选择）
+- 自动跳转到Explorer视图，该视图可对远端文件进行增、删、改、查等文件级别的操作（如果没有跳转子手工选择）
 
 ![image](https://github.com/stayyule/sonic-test/wiki/image/DEBUG_6.png)
 - 安装插件。选择扩展视图，安装Python插件（必选）
@@ -56,7 +55,7 @@ nohup /usr/bin/code-server --bind-addr 0.0.0.0:8080 >> code-server-log.log 2>&1 
 - 启用插件
 
 ![image](https://github.com/stayyule/sonic-test/wiki/image/DEBUG_8.png)
-- 修改code-server设置（以下三个配置 文件在仓库中有保存，可直接使用）
+- 修改code-server设置（以下三个配置；文件在仓库中有保存，可直接使用）
 
 ![image](https://github.com/stayyule/sonic-test/wiki/image/DEBUG_9.png)
 ![image](https://github.com/stayyule/sonic-test/wiki/image/DEBUG_10.png)

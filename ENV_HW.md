@@ -16,8 +16,10 @@
 
 - 下载链接
 
-建议到keysight官网https://support.ixiacom.com/public/support-overview/product-support/downloads-updates/versions/68 
-下载9.10或以上版本的IxNetwork Web Edition - Docker deployment，请确保该版本与硬件测试仪版本一致
+建议到keysight官网 
+下载9.10或以上版本的
+[IxNetwork Web Edition - Docker deployment](https://support.ixiacom.com/public/support-overview/product-support/downloads-updates/versions/68)
+，请确保该版本与硬件测试仪版本一致
 
 - docker
 

@@ -32,11 +32,11 @@ keysight官网
     ovs-vsctl show
     ```
 
-   - 编辑配置文件 ixiave1.xml 
+   - 编辑配置文件 ixiave.xml 
 
     ```xml
     <domain type="kvm">     
-        <name>ixiave1</name>   //虚拟机名称 
+        <name>ixiave</name>   //虚拟机名称 
         <memory unit="MiB">8192</memory>   //虚拟机最大内存上线     
         <currentMemory unit="MiB">8192</currentMemory>    //虚拟机当前 内存 
         <vcpu>4</vcpu>     //cpu数量 
@@ -100,8 +100,8 @@ keysight官网
     - 运行以下命令行：
 
      ```
-     virsh define ixiave1.xml 
-     virsh start ixiave1 
+     virsh define ixiave.xml 
+     virsh start ixiave
      virsh autostart ixiave
      ```
 

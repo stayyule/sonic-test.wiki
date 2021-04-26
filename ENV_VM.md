@@ -8,6 +8,9 @@
 ## 测试拓扑图：
 
 采用社区测试拓扑连接，在Testbed server中部署IxNetwork VE和IxNetwork API Server
+  ![image](./image/ENV_VM_1.png)
+> 左侧拓扑基于社区拓扑[testbed-server](https://github.com/Azure/sonic-mgmt/blob/master/docs/testbed/img/testbed-server.png)添加了IxNetwork VE和docker API Server    
+> 右侧拓扑源于社区拓扑[testbed](https://github.com/Azure/sonic-mgmt/blob/master/docs/testbed/img/testbed.png)
 
 ## IxNetwork VE部署
 
@@ -117,6 +120,9 @@ keysight官网
     set ip [-h] <interface> <IP/"dhcp"> [<netmask>] [<gateway>]
     ```
 
+   - 登录IxNetwork web UI，新建Session，验证是否可以连接虚拟机框并显示端口：
+    ![image](./image/ENV_VM_2.png)
+
 ### IxNetwork API Server部署
 
 - 部署方式
@@ -141,8 +147,8 @@ docker run -d -p 443:443 --name apiserver --privileged=true  -u root --restart=a
 
 - 环境验证：
 
-浏览器输入IxNetwork API Server IP地址验证是否可以登录成功
-
+浏览器输入IxNetwork API Server IP地址验证是否可以登录成功  
+![image](./image/ENV_HW_2.png)
 
 
 

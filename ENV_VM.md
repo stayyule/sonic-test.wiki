@@ -1,15 +1,15 @@
 
 # 虚拟化仪表测试床
 
-- 测试拓扑图
-- IxNetwork VE 部署
-- IxNetwork API Server 部署
+- [测试拓扑图](#测试拓扑图)
+- [IxNetwork VE 部署](#IxNetwork-VE部署)
+- [IxNetwork API Server 部署](#IxNetwork-API-Server部署)
 
 ## 测试拓扑图：
 
 采用社区测试拓扑连接，在Testbed server中部署IxNetwork VE和IxNetwork API Server
 
-## IxNetwork VE部署说明
+## IxNetwork VE部署
 
 - 部署方式
 
@@ -21,81 +21,103 @@ keysight官网
 [下载](https://support.ixiacom.com/support-overview/product-support/downloads-updates/ixvm)
  
 
-- 开启VM: 
+- 操作步骤: 
 
-编辑配置文件 ixiave1.xml 
+   - 添加br1和ovs-ve1
+    
+    ```
+    brctl addbr br1
+    brctl show 
+    ovs-vsctl add-br ovs-ve1
+    ovs-vsctl show
+    ```
 
-```xml
-<domain type="kvm">     
-    <name>ixiave1</name>   //虚拟机名称 
-    <memory unit="MiB">8192</memory>   //虚拟机最大内存上线     
-    <currentMemory unit="MiB">8192</currentMemory>    //虚拟机当前 内存 
-    <vcpu>4</vcpu>     //cpu数量 
-    <os>         
-        <type arch="x86_64" machine="pc">hvm</type>         
-        <boot dev="hd" />     
-    </os> 
-    <features>         
-        <acpi />         
-        <apic />         
-        <pae />     
-    </features> 
-    <clock offset="localtime" /> 
-    <on_poweroff>destroy</on_poweroff>     
-    <on_reboot>restart</on_reboot>     
-    <on_crash>destroy</on_crash> 
-    <devices>         
-        <emulator>/usr/bin/qemu-system-x86_64</emulator>   //这个 位置一般不动，，这是你的kvm安装位置 
-       <disk type="file" device="disk">             
-           <driver name="qemu" type="qcow2"/>             
-           <source file="/home/wbox/Ixia/VE1/IxiaVE1.qcow2" />   //qcow2镜像盘位置             
-           <target dev='sda' bus='virtio'/>      
-           <alias name='virtio-disk0'/>         
-       </disk> 
-        <interface type="bridge">   
-            <model type='virtio'/>          
-            <source bridge="br1"/> 
-        </interface>
-        <interface type='bridge'>   
-            <model type='virtio'/>   
-            <source bridge='ovs-ve1'/>   
-            <virtualport type='openvswitch'/>  
-        </interface> 
-        <interface type='bridge'>                 
-            <model type='virtio'/>                 
-            <source bridge='ovs-ve1'/>                 
-            <virtualport type='openvswitch'/>         
-        </interface> 
-        <interface type='bridge'>                 
-            <model type='virtio'/>                 
-            <source bridge='ovs-ve1'/>                 
-            <virtualport type='openvswitch'/>         
-        </interface> 
-        <interface type='bridge'>                 
-            <model type='virtio'/>                 
-            <source bridge='ovs-ve1'/>                 
-            <virtualport type='openvswitch'/>  
-        </interface> 
-        <input type="mouse" bus="ps2" />  
-        <serial type='pty'>    
-            <target port='0'/>  
-        </serial>  
-        <graphics type='vnc' autoport="yes" keymap="en-us" listen="0.0.0.0"/>  
-        <console type='pty'>    
-            <target type='serial' port='0'/>  
-        </console>     
-    </devices>
-</domain>
-```
+   - 编辑配置文件 ixiave1.xml 
 
-运行以下命令行：
+    ```xml
+    <domain type="kvm">     
+        <name>ixiave1</name>   //虚拟机名称 
+        <memory unit="MiB">8192</memory>   //虚拟机最大内存上线     
+        <currentMemory unit="MiB">8192</currentMemory>    //虚拟机当前 内存 
+        <vcpu>4</vcpu>     //cpu数量 
+        <os>         
+            <type arch="x86_64" machine="pc">hvm</type>         
+            <boot dev="hd" />     
+        </os> 
+        <features>         
+            <acpi />         
+            <apic />         
+            <pae />     
+        </features> 
+        <clock offset="localtime" /> 
+        <on_poweroff>destroy</on_poweroff>     
+        <on_reboot>restart</on_reboot>     
+        <on_crash>destroy</on_crash> 
+        <devices>         
+            <emulator>/usr/bin/qemu-system-x86_64</emulator>   //这个 位置一般不动，，这是你的kvm安装位置 
+           <disk type="file" device="disk">             
+               <driver name="qemu" type="qcow2"/>             
+               <source file="/home/wbox/Ixia/VE1/IxiaVE1.qcow2" />   //qcow2镜像盘位置             
+               <target dev='sda' bus='virtio'/>      
+               <alias name='virtio-disk0'/>         
+           </disk> 
+            <interface type="bridge">   
+                <model type='virtio'/>          
+                <source bridge="br1"/> 
+            </interface>
+            <interface type='bridge'>   
+                <model type='virtio'/>   
+                <source bridge='ovs-ve1'/>   
+                <virtualport type='openvswitch'/>  
+            </interface> 
+            <interface type='bridge'>                 
+                <model type='virtio'/>                 
+                <source bridge='ovs-ve1'/>                 
+                <virtualport type='openvswitch'/>         
+            </interface> 
+            <interface type='bridge'>                 
+                <model type='virtio'/>                 
+                <source bridge='ovs-ve1'/>                 
+                <virtualport type='openvswitch'/>         
+            </interface> 
+            <interface type='bridge'>                 
+                <model type='virtio'/>                 
+                <source bridge='ovs-ve1'/>                 
+                <virtualport type='openvswitch'/>  
+            </interface> 
+            <input type="mouse" bus="ps2" />  
+            <serial type='pty'>    
+                <target port='0'/>  
+            </serial>  
+            <graphics type='vnc' autoport="yes" keymap="en-us" listen="0.0.0.0"/>  
+            <console type='pty'>    
+                <target type='serial' port='0'/>  
+            </console>     
+        </devices>
+    </domain>
+    ```
 
-```
-virsh define ixiave1.xml 
-virsh start ixiave1 
-```
+    - 运行以下命令行：
 
-### IxNetwork API Server部署说明
+     ```
+     virsh define ixiave1.xml 
+     virsh start ixiave1 
+     virsh autostart ixiave
+     ```
+
+   - 配置br的ip地址将管理口和br1绑定，将业务口加入ovs-ve1：
+      
+      编辑/etc/netplan下文件    
+      ovs-vsctl add-port ovs-ve1 业务网口名
+   
+   - 登录VE，更改IP：
+   
+    ```
+    virsh console ixiave  ---  admin/admin
+    set ip [-h] <interface> <IP/"dhcp"> [<netmask>] [<gateway>]
+    ```
+
+### IxNetwork API Server部署
 
 - 部署方式
 

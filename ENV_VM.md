@@ -125,7 +125,7 @@ keysight官网
 
    - 登录IxNetwork web UI，新建Session，验证是否可以连接虚拟机框并显示端口：
 
-    ![image](./image/ENV_VM_2.png)
+       ![image](./image/ENV_VM_2.png)
 
 ### IxNetwork API Server部署
 
@@ -153,7 +153,7 @@ docker run -d -p 443:443 --name apiserver --privileged=true  -u root --restart=a
 
 浏览器输入IxNetwork API Server IP地址验证是否可以登录成功 
  
-![image](./image/ENV_HW_2.png)
+   ![image](./image/ENV_HW_2.png)
 
 
 

@@ -124,6 +124,7 @@ keysight官网
     ```
 
    - 登录IxNetwork web UI，新建Session，验证是否可以连接虚拟机框并显示端口：
+
     ![image](./image/ENV_VM_2.png)
 
 ### IxNetwork API Server部署

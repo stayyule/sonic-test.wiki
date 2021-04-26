@@ -34,3 +34,4 @@ docker run -d -p 443:443 --name apiserver --privileged=true  -u root --restart=a
 - 环境验证：
 
 浏览器输入IxNetwork API Server IP地址验证是否可以登录成功
+![image](./image/ENV_HW_2.png)

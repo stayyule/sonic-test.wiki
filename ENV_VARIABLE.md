@@ -15,19 +15,25 @@ docker run -ti -d -p 10022:22  --restart=always --name sonicfor-1 --privileged=t
 
 进入/var/johnar/sonic-mgmt/ansible，修改以下文件：
 
-- 打开example_ixia文件，修改DUT相关信息
+- 打开example_ixia文件，修改DUT相关信息    
+![image](./image/ENV_VARIABLE_1.png)
 
-- 打开ixia文件，修改测试仪表相关信息
+- 打开ixia文件，修改测试仪表相关信息    
+![image](./image/ENV_VARIABLE_2.png)
 
 ## 修改testbed.csv文件
 
 该文件用于添加新的测试拓扑，和社区测试环境的拓扑添加略有不同
+    
+![image](./image/ENV_VARIABLE_3.png)
 
 - vm_base列为使用的测试仪表的名称，该名称对应的IP地址定义在/ansible /ixia文件中
 - ptf_ip列为ixnetwork api server的IP地址
 - ptf_image_name列未使用
 
 ## 修改ansible/files/sonic_ixia_links.csv
+
+![image](./image/ENV_VARIABLE_4.png)
 
 该文件包括了dut和测试仪表连接的拓扑信息
 - interface列为dut在该conf-name下使用的端口

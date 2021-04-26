@@ -15,10 +15,12 @@ docker run -ti -d -p 10022:22  --restart=always --name sonicfor-1 --privileged=t
 
 进入/var/johnar/sonic-mgmt/ansible，修改以下文件：
 
-- 打开example_ixia文件，修改DUT相关信息    
+- 打开example_ixia文件，修改DUT相关信息 
+   
 ![image](./image/ENV_VARIABLE_1.png)
 
 - 打开ixia文件，修改测试仪表相关信息    
+
 ![image](./image/ENV_VARIABLE_2.png)
 
 ## 修改testbed.csv文件

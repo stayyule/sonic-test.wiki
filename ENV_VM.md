@@ -9,8 +9,9 @@
 
 采用社区测试拓扑连接，在Testbed server中部署IxNetwork VE和IxNetwork API Server
   ![image](./image/ENV_VM_1.png)
-> 左侧拓扑基于社区拓扑[testbed-server](https://github.com/Azure/sonic-mgmt/blob/master/docs/testbed/img/testbed-server.png)添加了IxNetwork VE和docker API Server    
-> 右侧拓扑源于社区拓扑[testbed](https://github.com/Azure/sonic-mgmt/blob/master/docs/testbed/img/testbed.png)
+> 图片来源：    
+> 左侧拓扑基于社区拓扑[testbed-server](https://github.com/Azure/sonic-mgmt/blob/master/docs/testbed/img/testbed-server.png)，添加了IxNetwork VE和docker API Server    
+> 右侧拓扑来源于社区拓扑[testbed](https://github.com/Azure/sonic-mgmt/blob/master/docs/testbed/img/testbed.png)
 
 ## IxNetwork VE部署
 

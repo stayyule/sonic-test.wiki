@@ -1,6 +1,16 @@
 # License安装
 
+- [激活License](#激活License)
+- [验证License可以使用](验证License可以使用)
+
+## 激活License
+
 - 登录IxNetwork Web UI
 - Administration-> LICENSE MANAGER->ACTIVATE LICENSE
 
 >该功能在9.10及以上版本支持，若使用9.10之前版本，请额外安装License Utility进行License激活。
+
+## 验证license可以使用
+
+- 登录IxNetwork web UI, 新建Session, 占用端口，新建Topology
+- 点击右侧设置图标->SETTINGS->License进行设置，设置成功，开始Test验证license配置是否正确

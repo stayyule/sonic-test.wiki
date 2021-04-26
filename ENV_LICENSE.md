@@ -1,7 +1,7 @@
 # License安装
 
 - [激活License](#激活License)
-- [验证License可以使用](验证License可以使用)
+- [验证License可以使用](#验证License可以使用)
 
 ## 激活License
 

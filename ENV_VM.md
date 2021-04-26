@@ -8,7 +8,9 @@
 ## 测试拓扑图：
 
 采用社区测试拓扑连接，在Testbed server中部署IxNetwork VE和IxNetwork API Server
+
   ![image](./image/ENV_VM_1.png)
+
 > 图片来源：    
 > 左侧拓扑基于社区拓扑[testbed-server](https://github.com/Azure/sonic-mgmt/blob/master/docs/testbed/img/testbed-server.png)，添加了IxNetwork VE和docker API Server    
 > 右侧拓扑来源于社区拓扑[testbed](https://github.com/Azure/sonic-mgmt/blob/master/docs/testbed/img/testbed.png)
@@ -148,7 +150,8 @@ docker run -d -p 443:443 --name apiserver --privileged=true  -u root --restart=a
 
 - 环境验证：
 
-浏览器输入IxNetwork API Server IP地址验证是否可以登录成功  
+浏览器输入IxNetwork API Server IP地址验证是否可以登录成功 
+ 
 ![image](./image/ENV_HW_2.png)
 
 

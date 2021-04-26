@@ -8,7 +8,7 @@
 硬件测试仪与被测设备端口一一相连
 
 ![image](./image/ENV_HW_1.png)
-
+> 图片来源于社区拓扑[single-dut-topology](https://github.com/Azure/sonic-mgmt/blob/master/docs/testbed/img/single-dut-topology.png)
 ## IxNetwork API Server部署说明
 
 - 部署方式

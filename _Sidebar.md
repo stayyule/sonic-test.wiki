@@ -12,6 +12,12 @@
 - [脚本调用逻辑](https://github.com/stayyule/sonic-test/wiki/RUN_TESTCASE#脚本调用逻辑)
 
 
+# 脚本书写说明
+
+- [物理拓扑与配置](https://github.com/stayyule/sonic-test/wiki/WRITE_SCRIPT#物理拓扑与配置)
+- [脚本实现](https://github.com/stayyule/sonic-test/wiki/RUN_TESTCASE#脚本实现)
+
+
 
 # 远端调试开发工具
 

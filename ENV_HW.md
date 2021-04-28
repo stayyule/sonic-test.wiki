@@ -7,9 +7,9 @@
 
 硬件测试仪与被测设备端口一一相连
 
-![image](./image/ENV_HW_1.png)
+![single-dut-topology](https://github.com/Azure/sonic-mgmt/blob/master/docs/testbed/img/single-dut-topology.png)
 
-> 图片来源于社区拓扑[single-dut-topology](https://github.com/Azure/sonic-mgmt/blob/master/docs/testbed/img/single-dut-topology.png)
+> 图片来源于SONiC社区拓扑 https://github.com/Azure/sonic-mgmt/blob/master/docs/testbed/img/single-dut-topology.png
 
 
 ## IxNetwork API Server部署说明
@@ -38,4 +38,4 @@ docker run -d -p 443:443 --name apiserver --privileged=true  -u root --restart=a
 
 浏览器输入IxNetwork API Server IP地址验证是否可以登录成功
 
-![image](./image/ENV_HW_2.png)
+![image](https://github.com/stayyule/sonic-test/wiki/image/ENV_HW_2.png)

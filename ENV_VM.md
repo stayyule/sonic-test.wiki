@@ -9,7 +9,7 @@
 
 采用社区测试拓扑连接，在Testbed server中部署IxNetwork VE和IxNetwork API Server
 
-  ![image](https://github.com/stayyule/sonic-test/wiki/image/ENV_VM_1.png)
+![image](https://github.com/stayyule/sonic-test/wiki/image/ENV_VM_1.png)
 
 > 图片来源：    
 > 左侧拓扑基于社区拓扑[testbed-server](https://github.com/Azure/sonic-mgmt/blob/master/docs/testbed/img/testbed-server.png)，添加了IxNetwork VE和docker API Server    
@@ -21,113 +21,107 @@
 
 以VM方式部署在社区测试床Testbed Server中
 
-- 下载链接
+- Keysight官网[下载](https://support.ixiacom.com/support-overview/product-support/downloads-updates/ixvm)
 
-keysight官网
-[下载](https://support.ixiacom.com/support-overview/product-support/downloads-updates/ixvm)
- 
+- 添加br1和ovs-ve1
 
-- 操作步骤: 
+```
+brctl addbr br1
+brctl show 
+ovs-vsctl add-br ovs-ve1
+ovs-vsctl show
+```
 
-   - 添加br1和ovs-ve1
-    
-    ```
-    brctl addbr br1
-    brctl show 
-    ovs-vsctl add-br ovs-ve1
-    ovs-vsctl show
-    ```
+- 编辑配置文件 ixiave.xml 
 
-   - 编辑配置文件 ixiave.xml 
+```xml
+<domain type="kvm">     
+    <name>ixiave</name>   //虚拟机名称 
+    <memory unit="MiB">8192</memory>   //虚拟机最大内存上线     
+    <currentMemory unit="MiB">8192</currentMemory>    //虚拟机当前 内存 
+    <vcpu>4</vcpu>     //cpu数量 
+    <os>         
+        <type arch="x86_64" machine="pc">hvm</type>         
+        <boot dev="hd" />     
+    </os> 
+    <features>         
+        <acpi />         
+        <apic />         
+        <pae />     
+    </features> 
+    <clock offset="localtime" /> 
+    <on_poweroff>destroy</on_poweroff>     
+    <on_reboot>restart</on_reboot>     
+    <on_crash>destroy</on_crash> 
+    <devices>         
+        <emulator>/usr/bin/qemu-system-x86_64</emulator>   //这个 位置一般不动，，这是你的kvm安装位置 
+       <disk type="file" device="disk">             
+           <driver name="qemu" type="qcow2"/>             
+           <source file="/home/wbox/Ixia/VE1/IxiaVE1.qcow2" />   //qcow2镜像盘位置             
+           <target dev='sda' bus='virtio'/>      
+           <alias name='virtio-disk0'/>         
+       </disk> 
+        <interface type="bridge">   
+            <model type='virtio'/>          
+            <source bridge="br1"/> 
+        </interface>
+        <interface type='bridge'>   
+            <model type='virtio'/>   
+            <source bridge='ovs-ve1'/>   
+            <virtualport type='openvswitch'/>  
+        </interface> 
+        <interface type='bridge'>                 
+            <model type='virtio'/>                 
+            <source bridge='ovs-ve1'/>                 
+            <virtualport type='openvswitch'/>         
+        </interface> 
+        <interface type='bridge'>                 
+            <model type='virtio'/>                 
+            <source bridge='ovs-ve1'/>                 
+            <virtualport type='openvswitch'/>         
+        </interface> 
+        <interface type='bridge'>                 
+            <model type='virtio'/>                 
+            <source bridge='ovs-ve1'/>                 
+            <virtualport type='openvswitch'/>  
+        </interface> 
+        <input type="mouse" bus="ps2" />  
+        <serial type='pty'>    
+            <target port='0'/>  
+        </serial>  
+        <graphics type='vnc' autoport="yes" keymap="en-us" listen="0.0.0.0"/>  
+        <console type='pty'>    
+            <target type='serial' port='0'/>  
+        </console>     
+    </devices>
+</domain>
+```
 
-    ```xml
-    <domain type="kvm">     
-        <name>ixiave</name>   //虚拟机名称 
-        <memory unit="MiB">8192</memory>   //虚拟机最大内存上线     
-        <currentMemory unit="MiB">8192</currentMemory>    //虚拟机当前 内存 
-        <vcpu>4</vcpu>     //cpu数量 
-        <os>         
-            <type arch="x86_64" machine="pc">hvm</type>         
-            <boot dev="hd" />     
-        </os> 
-        <features>         
-            <acpi />         
-            <apic />         
-            <pae />     
-        </features> 
-        <clock offset="localtime" /> 
-        <on_poweroff>destroy</on_poweroff>     
-        <on_reboot>restart</on_reboot>     
-        <on_crash>destroy</on_crash> 
-        <devices>         
-            <emulator>/usr/bin/qemu-system-x86_64</emulator>   //这个 位置一般不动，，这是你的kvm安装位置 
-           <disk type="file" device="disk">             
-               <driver name="qemu" type="qcow2"/>             
-               <source file="/home/wbox/Ixia/VE1/IxiaVE1.qcow2" />   //qcow2镜像盘位置             
-               <target dev='sda' bus='virtio'/>      
-               <alias name='virtio-disk0'/>         
-           </disk> 
-            <interface type="bridge">   
-                <model type='virtio'/>          
-                <source bridge="br1"/> 
-            </interface>
-            <interface type='bridge'>   
-                <model type='virtio'/>   
-                <source bridge='ovs-ve1'/>   
-                <virtualport type='openvswitch'/>  
-            </interface> 
-            <interface type='bridge'>                 
-                <model type='virtio'/>                 
-                <source bridge='ovs-ve1'/>                 
-                <virtualport type='openvswitch'/>         
-            </interface> 
-            <interface type='bridge'>                 
-                <model type='virtio'/>                 
-                <source bridge='ovs-ve1'/>                 
-                <virtualport type='openvswitch'/>         
-            </interface> 
-            <interface type='bridge'>                 
-                <model type='virtio'/>                 
-                <source bridge='ovs-ve1'/>                 
-                <virtualport type='openvswitch'/>  
-            </interface> 
-            <input type="mouse" bus="ps2" />  
-            <serial type='pty'>    
-                <target port='0'/>  
-            </serial>  
-            <graphics type='vnc' autoport="yes" keymap="en-us" listen="0.0.0.0"/>  
-            <console type='pty'>    
-                <target type='serial' port='0'/>  
-            </console>     
-        </devices>
-    </domain>
-    ```
+- 运行以下命令行：
 
-    - 运行以下命令行：
+ ```
+ virsh define ixiave.xml 
+ virsh start ixiave
+ virsh autostart ixiave
+ ```
 
-     ```
-     virsh define ixiave.xml 
-     virsh start ixiave
-     virsh autostart ixiave
-     ```
+- 配置br的ip地址将管理口和br1绑定，将业务口加入ovs-ve1：
+  
+编辑/etc/netplan下文件    
+ovs-vsctl add-port ovs-ve1 业务网口名
 
-   - 配置br的ip地址将管理口和br1绑定，将业务口加入ovs-ve1：
-      
-      编辑/etc/netplan下文件    
-      ovs-vsctl add-port ovs-ve1 业务网口名
-   
-   - 登录VE，更改IP：
-   
-    ```
-    virsh console ixiave  ---  admin/admin
-    set ip [-h] <interface> <IP/"dhcp"> [<netmask>] [<gateway>]
-    ```
+- 登录VE，更改IP：
 
-   - 登录IxNetwork web UI，新建Session，验证是否可以连接虚拟机框并显示端口：
+```
+virsh console ixiave  ---  admin/admin
+set ip [-h] <interface> <IP/"dhcp"> [<netmask>] [<gateway>]
+```
 
-       ![image](https://github.com/stayyule/sonic-test/wiki/image/ENV_VM_2.png)
+- 登录IxNetwork web UI，新建Session，验证是否可以连接虚拟机框并显示端口：
+  
+![image](https://github.com/stayyule/sonic-test/wiki/image/ENV_VM_2.png)
 
-### [IxNetwork API Server部署](https://github.com/stayyule/sonic-test/wiki/ENV_HW#ixnetwork-api-server%E9%83%A8%E7%BD%B2%E8%AF%B4%E6%98%8E)
+### IxNetwork API Server部署
 
-
+[这里](https://github.com/stayyule/sonic-test/wiki/ENV_HW#ixnetwork-api-server%E9%83%A8%E7%BD%B2%E8%AF%B4%E6%98%8E)
 

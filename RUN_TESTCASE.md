@@ -1,6 +1,9 @@
 # 自动化运行说明
 
-Keysight扩充测试床使用[PYTEST测试框架](https://github.com/pytest-dev/pytest)实现测试例的编写和执行，并添加了私有conftest.py文件来实现仪表相关的[fixture](https://docs.pytest.org/en/stable/fixture.html)功能接口, 如ixiahost, ixia_api_server_session, get_ixia_port_list等。
+Keysight扩充测试床使用 [PYTEST测试框架](https://github.com/pytest-dev/pytest)
+实现测试例的编写和执行，并添加了私有conftest.py文件来实现仪表相关的
+[fixture](https://docs.pytest.org/en/stable/fixture.html) 功能接口, 
+如ixiahost, ixia_api_server_session, get_ixia_port_list等。
 
 - [测试例运行](#测试例运行)
 - [脚本调用逻辑](#脚本调用逻辑)
@@ -21,19 +24,14 @@ pytest --host-pattern accton-as7716 –testbed vms-example-ixia-1   ixia/test_ix
 
 - 测试例运行方式：
 pytest默认会执行该目录下所有符合pytest格式要求的测试例，可以使用以下不同的命定执行特定测试例
+  
 
-   - 单个python文件中的测试例:           
-pytest ixia/test_case_1.py
-
-   - 多个Python文件中的测试例:           
-pytest ixia/test_case_1.py ixia/test_case_2.py
-
-   - 选择python文件中的某些测试例函数:	   
-pytest  -k "test_case_1 or test_case_3" 
-	
-   - 通过marker选择运行测试例:	   
-pytest  -m ‘testbgp’
-
+| 运行方式 | 命令 |
+| ------- | ---------------- |
+| 单个python文件中的测试例 | pytest ixia/test_case_1.py |
+| 多个Python文件中的测试例 | pytest ixia/test_case_1.py ixia/test_case_2.py |
+| 选择python文件中的某些测试例函数 | pytest  -k "test_case_1 or test_case_3" | 
+| 通过marker选择运行测试例 | pytest  -m ‘testbgp’ | 
 
 ## 脚本调用逻辑
 

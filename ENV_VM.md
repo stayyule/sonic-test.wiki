@@ -9,7 +9,7 @@
 
 采用社区测试拓扑连接，在Testbed server中部署IxNetwork VE和IxNetwork API Server
 
-  ![image](./image/ENV_VM_1.png)
+  ![image](https://github.com/stayyule/sonic-test/wiki/image/ENV_VM_1.png)
 
 > 图片来源：    
 > 左侧拓扑基于社区拓扑[testbed-server](https://github.com/Azure/sonic-mgmt/blob/master/docs/testbed/img/testbed-server.png)，添加了IxNetwork VE和docker API Server    
@@ -125,36 +125,9 @@ keysight官网
 
    - 登录IxNetwork web UI，新建Session，验证是否可以连接虚拟机框并显示端口：
 
-       ![image](./image/ENV_VM_2.png)
+       ![image](https://github.com/stayyule/sonic-test/wiki/image/ENV_VM_2.png)
 
-### IxNetwork API Server部署
-
-- 部署方式
-
-以容器方式部署在社区测试床Testbed Server中
-
-- 下载链接
-
-建议到keysight官网 
-下载9.10或以上版本的
-[IxNetwork Web Edition - Docker deployment](https://support.ixiacom.com/public/support-overview/product-support/downloads-updates/versions/68)
-，请确保该版本与IxNetwork VE版本一致
-
-- docker
-
-建议使用Testbed server IP作为IxNetwork API Server IP，运行命令参考如下：
-
-```
-docker load -i Ixia_IxNetworkWeb_Docker_9.10.2007.146.tar 
-docker run -d -p 443:443 --name apiserver --privileged=true  -u root --restart=always ixnetworkweb_9.10.2007.146_image 
-```
-
-- 环境验证：
-
-浏览器输入IxNetwork API Server IP地址验证是否可以登录成功 
- 
-   ![image](./image/ENV_HW_2.png)
-
+### [IxNetwork API Server部署](https://github.com/stayyule/sonic-test/wiki/ENV_HW#ixnetwork-api-server%E9%83%A8%E7%BD%B2%E8%AF%B4%E6%98%8E)
 
 
 

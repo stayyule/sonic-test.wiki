@@ -4,7 +4,7 @@
 - [脚本实现](#脚本实现)
 
 
-##物理拓扑与配置
+## 物理拓扑与配置
 
 由测试仪向DUT 发送HopLimit为0和1的IPv6报文，目的地址为测试仪另外一个端口，预期DUT不转发
 
@@ -24,7 +24,7 @@
 
 3.配置验证流量命名为hoplimit_0, hoplimit_1
 
-![image](https://github.com/stayyule/sonic-test/wiki/image/WRITE_SCRIPT_3.png)
+![image](https://github.com/stayyule/sonic-test/wiki/image/WRITE_SCRIPT_4.png)
 
 4.流量type为IPv6状态流，流量中MAC地址和IPV地址设置会从协议栈自动更新
 
@@ -32,14 +32,15 @@
 
 5.设置两条流HOP Limit字段分别为0和1
 
-![image](https://github.com/stayyule/sonic-test/wiki/image/WRITE_SCRIPT_4.png)
 ![image](https://github.com/stayyule/sonic-test/wiki/image/WRITE_SCRIPT_5.png)
+
+![image](https://github.com/stayyule/sonic-test/wiki/image/WRITE_SCRIPT_6.png)
 
 6.完成手动配置，将ixNetwork 配置文件保存成为.ixncfg文件
  
 
 
-##脚本实现
+## 脚本实现
 
 [完整脚本下载]
 
@@ -77,7 +78,9 @@ dut2IxiaNet = "2000:0:1:1::"
 ```
 
 `tests/common/reboot/logger`: 日志记录
+
 `tests/common/ixia/ixia_helpers.py`:  ixNetwork 高层封装接口
+
 `tests/ Common/helpers/assertions/pytest_assert`:  脚本运行PASS, FAIL判断函数
 
 
@@ -174,6 +177,7 @@ Intf,vlanid=get_connection_info(testbed)
 命令中要输出对应端口时建议使用变量输入的方式，如本例中CmdList.append('interface ' + intf['dut1port1'])，其中intf['dut1port1']就是DUT1的端口Eth400GE31（详见sonic_ixia_links.csv表格配置）
 
 
+
 - 加载仪表配置文件，配置拓扑启动协议
 
 ```python
@@ -209,7 +213,7 @@ Intf,vlanid=get_connection_info(testbed)
 此部分所有用例可以复用，其中start_protocols有一个checkstatus的参数设置，设置为True的时候，会检测所有协议状态全部为up才是pass,如果设置为FALSE,则不check状态
 
 
--流量统计判断操作
+- 流量统计判断操作
 
 ```python
     ###############################################################
@@ -248,7 +252,7 @@ Intf,vlanid=get_connection_info(testbed)
 可以通过流名判断及对应的相关统计项根据用例设计做结果判断
 
 
--清除DUT配置
+- 清除DUT配置
 
 ```python
     ##############################################################
@@ -289,7 +293,7 @@ Intf,vlanid=get_connection_info(testbed)
 为防止影响下一个用例配置，需要在每个用例之后清除dut的配置
 
 
--结果判断
+- 结果判断
 
 ```python
    ##############################################################

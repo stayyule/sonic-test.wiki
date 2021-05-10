@@ -17,7 +17,7 @@ Code-Server 是为开发者构建一个便捷统一的开发环境，让开发�
 - 切换到当前用户的根目录： cd ~
 - 下载Code-Server并安装
 ```
-curl -fOL https://github.com/cdr/code-server/releases/download/v3.9.2/code-server3.9.2amd64.deb
+curl -fOL https://github.com/cdr/code-server/releases/download/v3.9.2/code-server_3.9.2_amd64.deb
 sudo dpkg -i code-server3.9.2amd64.deb
 ```
 

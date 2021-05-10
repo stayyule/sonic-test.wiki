@@ -15,13 +15,13 @@
 # 自动化运行说明
 
 - [测试例运行](https://github.com/stayyule/sonic-test/wiki/RUN_TESTCASE#测试例运行)
-- [脚本工作流](https://github.com/stayyule/sonic-test/wiki/RUN_TESTCASE#脚本调用逻辑)
+- [脚本工作流](https://github.com/stayyule/sonic-test/wiki/RUN_TESTCASE#脚本工作流)
 
 
 # 脚本书写说明
 
-- [可视化用例设计](https://github.com/stayyule/sonic-test/wiki/WRITE_SCRIPT#可视化用例设计)
-- [脚本实现](https://github.com/stayyule/sonic-test/wiki/WRITE_SCRIPT#脚本实现)
+- [可视化用例设计](https://github.com/stayyule/sonic-test/wiki/DESIGN_SCRIPT)
+- [脚本实现](https://github.com/stayyule/sonic-test/wiki/WRITE_SCRIPT)
 
 
 # 远端调试开发工具

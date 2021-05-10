@@ -1,10 +1,10 @@
 # 脚本书写说明
 
-- [物理拓扑与配置](#物理拓扑与配置)
+- [可视化用例设计](#可视化用例设计)
 - [脚本实现](#脚本实现)
 
 
-## 物理拓扑与配置
+## 可视化用例设计
 
 由测试仪向DUT 发送HopLimit为0和1的IPv6报文，目的地址为测试仪另外一个端口，预期DUT不转发
 
@@ -12,7 +12,7 @@
 
 ![image](https://github.com/stayyule/sonic-test/wiki/image/WRITE_SCRIPT_1.png)
 
- - IxNetwork配置: 
+ - 打开IxNetwork: 
 
 1.配置测试仪端口的DeviceGroup协议栈，添加ipv6地址
 
@@ -42,7 +42,7 @@
 
 ## 脚本实现
 
-[完整脚本下载]
+[完整脚本]
 
 - 用例脚本需要加载的库和变量设置
 
@@ -81,7 +81,7 @@ dut2IxiaNet = "2000:0:1:1::"
 
 `tests/common/ixia/ixia_helpers.py`:  ixNetwork 高层封装接口
 
-`tests/ Common/helpers/assertions/pytest_assert`:  脚本运行PASS, FAIL判断函数
+`tests/common/helpers/assertions/pytest_assert`:  脚本运行PASS, FAIL判断函数
 
 
 - 准备预置条件
@@ -117,12 +117,14 @@ configfile的设置，默认和脚本放在同一个目录下，和脚本相同�
 
 ![image](https://github.com/stayyule/sonic-test/wiki/image/WRITE_SCRIPT_9.png)
 
-其中步骤1.3 中DUT信息读取自表格为ansible/files/sonic_ixia_links.csv
+其中步骤1.3 中DUT信息读取自表格为`ansible/files/sonic_ixia_links.csv`
 
 ![image](https://github.com/stayyule/sonic-test/wiki/image/WRITE_SCRIPT_7.png)
 
-Intf,vlanid=get_connection_info(testbed)
-读取sonic_ixia_links.csv表格信息，返回intf,vlanid两个dict(),分别以dut-port为key,以interface,vlanid为value
+    Intf,vlanid=get_connection_info(testbed)
+
+读取`sonic_ixia_links.csv`表格信息，返回`intf`,`vlanid`两个dict(),分别以`dut-port`为key,
+以`interface`,`vlanid`为value
 
 - DUT下发配置
 
@@ -173,8 +175,12 @@ Intf,vlanid=get_connection_info(testbed)
    
 ```
 
-`send_cmd`方法需要输入dut_ip, 及configList两个参数，返回值是configList里面最后一条命令的回显
-命令中要输出对应端口时建议使用变量输入的方式，如本例中CmdList.append('interface ' + intf['dut1port1'])，其中intf['dut1port1']就是DUT1的端口Eth400GE31（详见sonic_ixia_links.csv表格配置）
+`send_cmd`方法需要输入`dut_ip`, 及`configList`两个参数，返回值是`configList`里面最后一条命令的回显
+命令中要输出对应端口时建议使用变量输入的方式，如本例中
+
+    CmdList.append('interface ' + intf['dut1port1'])
+
+其中`intf['dut1port1']`就是DUT1的端口 Eth400GE31（详见`sonic_ixia_links.csv`表格配置）
 
 
 
@@ -209,8 +215,9 @@ Intf,vlanid=get_connection_info(testbed)
     time.sleep(5)
 ```
 
-'load_config' : 导入IxNetwork配置文件
-此部分所有用例可以复用，其中start_protocols有一个checkstatus的参数设置，设置为True的时候，会检测所有协议状态全部为up才是pass,如果设置为FALSE,则不check状态
+`load_config` : 导入IxNetwork配置文件
+此部分所有用例可以复用，其中`start_protocols`有一个`checkstatus`的参数设置，
+设置为True的时候，会检测所有协议状态全部为up才是pass,如果设置为FALSE,则不check状态
 
 
 - 流量统计判断操作

@@ -30,7 +30,7 @@ CRC32: 12C74C92
 ### 定制UBUNTU系统安装
 ```
 将下载的ISO文件通过烧录到U盘、光盘、服务器远端镜像挂载（BMC）等方式开始安装
-目前支持UEFI和Legacy梁祝模式，推荐使用Legacy模式
+目前支持UEFI和Legacy两种模式，推荐使用Legacy模式
 在语言选择界面有30秒的时间，如果自动安装只需等待，如果需要手动安装则手工选择语言后即可手工安装。
 ```
 
@@ -39,13 +39,13 @@ CRC32: 12C74C92
 
 ### 执行shell脚本后，配置br的ip地址将管理口和br1绑定，将业务口加入ovs-ve1 虚拟交换机
 
-Bridge配置示例
+Bridge配置示例（SSH root权限下操作）
 
 ![](https://github.com/stayyule/sonic-test/wiki/image/ENV_AUTO_1.png)
 
 OVS配置命令：ovs-vsctl add-port ovs-ve1 [业务口]
 
-### 配置VE管理IP
+### 配置VE管理IP（SSH root权限下操作）
 登录VE，更改IP：
 
 ```

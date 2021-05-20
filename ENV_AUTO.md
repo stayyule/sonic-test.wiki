@@ -54,8 +54,13 @@ set ip [-h] <interface> <IP/"dhcp"> [<netmask>] [<gateway>]
 ```
 
 ### 部署验证
-- 登录IxNetwork web UI，新建Session，验证是否可以连接虚拟机框并显示端口：
+登录IxNetwork web UI，新建Session，验证是否可以连接虚拟机框并显示端口：
   
 ![image](https://github.com/stayyule/sonic-test/wiki/image/ENV_VM_2.png)
 
-
+### 测试用例运行及开发
+- [License](https://github.com/stayyule/sonic-test/wiki/ENV_LICENSE)
+- [环境参数修改](https://github.com/stayyule/sonic-test/wiki/ENV_VARIABLE)
+- [运行一个 sonic-test 脚本](https://github.com/stayyule/sonic-test/wiki/RUN_TESTCASE)
+- [编写一个新的 IPv6 脚本](https://github.com/stayyule/sonic-test/wiki/WRITE_SCRIPT)
+- [开发工具集成](https://github.com/stayyule/sonic-test/wiki/DEBUG)

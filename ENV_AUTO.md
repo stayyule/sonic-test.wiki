@@ -35,7 +35,7 @@ CRC32: 12C74C92
 ```
 
 ### 软件部署
-系统安装完成后配置网络，使用ixia/Ixia.com通过SSH登录系统，切换换到root用户下，执行/Ixia目录下的run.sh脚本（命令 ：bash ./run.sh，最好使用ssh方式执行shell脚本，控制台直接执行shell脚本中文显示需要自行修改）
+系统安装完成后配置网络，使用ixia/Ixia.com通过SSH登录系统，切换换到root用户下（密码Ixia.com），执行/Ixia目录下的run.sh脚本（命令 ：bash ./run.sh，最好使用ssh方式执行shell脚本，控制台直接执行shell脚本中文显示需要自行修改）
 
 ### 执行shell脚本后，配置br的ip地址将管理口和br1绑定，将业务口加入ovs-ve1 虚拟交换机
 

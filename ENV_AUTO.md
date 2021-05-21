@@ -49,7 +49,7 @@ OVS配置命令：ovs-vsctl add-port ovs-ve1 [业务口]
 登录VE，更改IP：
 
 ```
-virsh console vmID（ixiave）  ---  admin/admin
+virsh console ixiave  ---  admin/admin
 set ip [-h] <interface> <IP/"dhcp"> [<netmask>] [<gateway>]
 ```
 

@@ -113,7 +113,8 @@ ovs-vsctl add-port ovs-ve1 业务网口名
 - 登录VE，更改IP：
 
 ```
-virsh console ixiave  (用户名/密码：admin/admin）
+virsh console ixiave  
+> 用户名/密码：admin/admin
 set ip [-h] <interface> <IP/"dhcp"> [<netmask>] [<gateway>]
 ```
 

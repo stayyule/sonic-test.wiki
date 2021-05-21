@@ -20,9 +20,9 @@ ixNetwork API Server地址： 请查看[IxNetwork API Server部署说明](https:
 
 ![image](https://github.com/stayyule/sonic-test/wiki/image/DEBUG_SCRIPT_3.png)
 
-- 点击IxNetwork Test对应的session,进入ixNetwork web配置界面，查看端口，协议，流量等状态
-端口显示绿色， 表示端口正常up
-协议启动后为绿色，表示所有协议栈启动正常， 如果有红色，或者黄色，请检查ixNetwork协议栈配置及对应DUT接口的协议状态及配置
+- 点击IxNetwork Test对应的session,进入ixNetwork web配置界面，查看端口，协议，流量等状态。
+  端口显示绿色， 表示端口正常up。
+  协议启动后为绿色，表示所有协议栈启动正常， 如果有红色，或者黄色，请检查ixNetwork协议栈配置及对应DUT接口的协议状态及配置。
 
 ![image](https://github.com/stayyule/sonic-test/wiki/image/DEBUG_SCRIPT_4.png)
 

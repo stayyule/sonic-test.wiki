@@ -22,6 +22,7 @@
 
 - [可视化用例设计](https://github.com/stayyule/sonic-test/wiki/DESIGN_SCRIPT)
 - [脚本实现](https://github.com/stayyule/sonic-test/wiki/WRITE_SCRIPT)
+- [脚本调试](https://github.com/stayyule/sonic-test/wiki/DEBUG_SCRIPT)
 
 
 # 远端调试开发工具

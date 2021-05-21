@@ -114,9 +114,10 @@ ovs-vsctl add-port ovs-ve1 业务网口名
 
 ```
 virsh console ixiave  
-> 用户名/密码：admin/admin
 set ip [-h] <interface> <IP/"dhcp"> [<netmask>] [<gateway>]
 ```
+> 用户名/密码：admin/admin
+
 
 - 登录IxNetwork web UI，新建Session，验证是否可以连接虚拟机框并显示端口：
   

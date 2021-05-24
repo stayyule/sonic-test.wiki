@@ -6,16 +6,23 @@
 ## 激活License
 
 - 在浏览器中输入IxNetwork VE的IP地址，登录IxNetwork VE
+
 - 进入License Manager
+  
   点击右侧设置图标 -> Administration-> SYSTEM -> LICENSE MANAGER
+  
   License Server设置为localhost的地址，将license安装到IxNetwork VE上
+
 - 在线安装License
+  
   点击ACTIVATE LICENSE
 
 ![image](./image/ENV_LICENSE_1.png)
 
 - 离线安装License
+  
   点击OFFLINE OPERATIONS -> GENERATE REQUEST， 保存request文件发给Keysight Support
+  
   点击OFFLINE OPERATIONS -> IMPORT LICENSE， 导入Keysight Support申请的license文件
 
 ![image](./image/ENV_LICENSE_4.png)

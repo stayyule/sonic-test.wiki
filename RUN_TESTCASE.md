@@ -13,6 +13,7 @@
 - 命令行：
 同社区测试例运行方式相同，通过pytest命令行运行测试例，具体参考如下：
 ~~~
+cd /var/johnar/sonic-test/tests
 pytest --host-pattern accton-as7716 –testbed vms-example-ixia-1   ixia/test_ixia_demo_32_bgp.py 
 ~~~
     - host-pattern: 被测DUT名称，全部DUT列表位于example_ixia文件中

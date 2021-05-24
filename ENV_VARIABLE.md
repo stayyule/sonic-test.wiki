@@ -7,9 +7,16 @@
 ## 运行测试环境
 
 ```
+加载sonic-mgmt 容器（如果使用的自动部署本步骤忽略）
 docker load -i docker load -i sonic_mgmt_general_version.tar
 docker run -ti -d -p 10022:22  --restart=always --name sonicfor-1 --privileged=true sonic_mgmt_general_version:v0910
 ```
+
+```
+进入sonic测试管理容器
+docker exec -it SonicForIxia bash
+```
+注意：一下步骤操作全部都在sonic测试容器里面
 
 ## 修改inventory文件
 

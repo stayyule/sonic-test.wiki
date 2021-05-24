@@ -11,7 +11,7 @@
   
   点击右侧设置图标 -> Administration-> SYSTEM -> LICENSE MANAGER
   
-  License Server设置为localhost的地址，将license安装到IxNetwork VE上
+  License Server设置为localhost，将license安装到IxNetwork VE上
 
 - 在线安装License
   
@@ -28,6 +28,7 @@
 ![image](./image/ENV_LICENSE_4.png)
 
 >该功能在9.10及以上版本支持，若使用9.10之前版本，请额外安装License Utility进行License激活。
+
 
 
 ## 验证license可以使用

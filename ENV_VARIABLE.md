@@ -18,6 +18,12 @@ docker exec -it SonicForIxia bash
 ```
 注意：以下步骤操作全部都在sonic测试容器里面
 
+## 从git同步最新框架及Demo脚本
+
+```
+cd /var/johnar
+git clone https://github.com/stayyule/sonic-test.git
+```
 ## 修改inventory文件
 
 进入/var/johnar/sonic-test/ansible，修改以下文件：

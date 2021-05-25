@@ -37,7 +37,7 @@
 
 ![image](./image/ENV_LICENSE_2.png)
 
-- 点击右侧设置图标->SETTINGS->License进行设置，设置成功，开始Test验证license配置是否正确
+- 点击右侧设置图标->SETTINGS->License进行设置（License设置按照实际license的填写），设置成功，开始Test验证license配置是否正确
 
 ![image](./image/ENV_LICENSE_3.png)
 

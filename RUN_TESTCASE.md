@@ -12,6 +12,7 @@
 
 - 命令行：
 同社区测试例运行方式相同，通过pytest命令行运行测试例，具体参考如下：
+- 注意：所有操作都在sonic测试管理容器（docker exec -it SonicForIxia bash）
 ~~~
 cd /var/johnar/sonic-test/tests
 pytest --host-pattern accton-as7716 –testbed vms-example-ixia-1   ixia/test_ixia_demo.py 

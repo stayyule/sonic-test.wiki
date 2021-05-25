@@ -15,7 +15,6 @@
 - 200/400GE 测试 Aresone [进入](https://github.com/stayyule/sonic-test/wiki/ENV_HW)
 - 10/25/40/50/100GE 测试 Novus [进入](https://github.com/stayyule/sonic-test/wiki/ENV_HW)
 - 100GE及以下速率 社区拓扑 PTF/Veos/IxNVE [进入](https://github.com/stayyule/sonic-test/wiki/ENV_VM)
-- 自动部署安装测试床 [进入](https://github.com/stayyule/sonic-test/wiki/ENV_AUTO)
 
 
 用例开发

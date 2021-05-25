@@ -10,6 +10,7 @@
 - [虚拟化仪表测试床](https://github.com/stayyule/sonic-test/wiki/ENV_VM)
 - [License安装](https://github.com/stayyule/sonic-test/wiki/ENV_LICENSE)
 - [环境参数修改](https://github.com/stayyule/sonic-test/wiki/ENV_VARIABLE)
+- [自动部署测试床](https://github.com/stayyule/sonic-test/wiki/ENV_AUTO)
 
 
 # 自动化运行说明

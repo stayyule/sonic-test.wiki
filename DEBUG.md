@@ -14,6 +14,7 @@ Code-Server 是为开发者构建一个便捷统一的开发环境，让开发�
 
 ## 安装
 
+- 在sonic测试管理容器（docker exec -it SonicForIxia bash）中安装
 - 切换到当前用户的根目录： cd ~
 - 下载Code-Server并安装
 ```

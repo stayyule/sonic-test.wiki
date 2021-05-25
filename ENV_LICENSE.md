@@ -5,13 +5,13 @@
 
 ## 激活License
 
-- 在浏览器中输入IxNetwork VE的IP地址，登录IxNetwork VE的Web界面
+- 在浏览器中输入Api Server的IP地址，登录Api Server的Web界面
 
 - 进入License Manager
   
   点击右侧“设置”图标 -> Administration-> SYSTEM -> LICENSE MANAGER
   
-  License Server设置为localhost，将license安装到IxNetwork VE上
+  License Server设置为IxNetwork VE的地址，将license安装到IxNetwork VE上
 
 - 在线安装License
   

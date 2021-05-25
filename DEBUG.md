@@ -29,6 +29,8 @@ nohup /usr/bin/code-server --bind-addr 0.0.0.0:8080 >> code-server-log.log 2>&1 
 
 > 提示：可通过当前目录下code-server-log.log文件查看实时log。
 
+- [增加sonic测试容器端口映射](https://www.jb51.net/article/127630.htm)
+
 - 通过游览器输入Testbed的管理地址+端口（8080）访问Code-Server。密码查看、修改在~/.config/code-server/config.yaml
   
 ![image](https://github.com/stayyule/sonic-test/wiki/image/DEBUG_1.png)

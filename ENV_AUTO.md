@@ -46,11 +46,12 @@ Bridge配置示例（SSH root权限下操作）
 OVS配置命令：ovs-vsctl add-port ovs-ve1 [业务口]
 
 ### 配置VE管理IP（SSH root权限下操作）
-登录VE，更改IP：
+登录VE（用户名 密码：admin/admin），更改IP：
 
 ```
-virsh console ixiave  ---  admin/admin
+virsh console ixiave 
 set ip [-h] <interface> <IP/"dhcp"> [<netmask>] [<gateway>]
+reboot machine
 ```
 
 ### 部署验证

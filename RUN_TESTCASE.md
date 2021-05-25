@@ -14,7 +14,7 @@
 同社区测试例运行方式相同，通过pytest命令行运行测试例，具体参考如下：
 ~~~
 cd /var/johnar/sonic-test/tests
-pytest --host-pattern accton-as7716 –testbed vms-example-ixia-1   ixia/test_ixia_demo_32_bgp.py 
+pytest --host-pattern accton-as7716 –testbed vms-example-ixia-1   ixia/test_ixia_demo.py 
 ~~~
     - host-pattern: 被测DUT名称，全部DUT列表位于example_ixia文件中
     - testbed: 测试拓扑选择，对应testbed.csv中的conf-name    

@@ -4,7 +4,7 @@
 适用于裸服务器、EXSI安装部署（如果在EXSI等虚拟化平台上需要配置EXSI层的VSwitch的混杂模式）
 
 ## 自动部署安装镜像
-镜像下载连接请发送邮件至eric.yu@keysight.com ，邮件格式如下：
+请发送邮件至eric.yu@keysight.com 获取镜像下载链接，邮件格式如下：
 
 主题：SONIC-TEST自动部署镜像
 
@@ -13,7 +13,7 @@
 姓名：
 电话：
 公司名称：
-使用sonic-test的目的/项目名称
+使用sonic-test的项目简介
 ```
 
 ## 安装部署步骤

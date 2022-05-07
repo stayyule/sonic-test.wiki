@@ -15,7 +15,7 @@
 - 注意：所有操作都在sonic测试管理容器（docker exec -it SonicForIxia bash）
 ~~~
 cd /var/johnar/sonic-test/tests
-pytest --host-pattern accton-as7716 –testbed vms-example-ixia-1   ixia/test_ixia_demo.py 
+pytest --host-pattern accton-as7716 --testbed vms-example-ixia-1   ixia/test_ixia_demo.py 
 ~~~
     - host-pattern: 被测DUT名称，全部DUT列表位于example_ixia文件中
     - testbed: 测试拓扑选择，对应testbed.csv中的conf-name    
